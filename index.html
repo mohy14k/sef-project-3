@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>3rd project</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+    
+    <!-- header -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-light border-bottom position-absolute w-100 top-0">
+            <div class="container-fluid">
+
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <img src="images/ChatGPT Image Oct 22, 2025, 01_30_50 PM.png" alt="logo" width="60" class="me-2">  <!-- logo image -->
+                    <span class="fw-bold text-warning">Urban Bite</span> <!-- العنوان الموقع -->
+                </a>
+
+                <!-- Toggle button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar content -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+
+                    <!-- Links -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About Us</a>
+                        </li>
+
+                        <!-- Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Menu</a>
+                            
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Pizza</a></li>
+                                <li><a class="dropdown-item" href="#">Burger</a></li>
+                                <li><a class="dropdown-item" href="#">Healthy Salad</a></li>
+                                <li><a class="dropdown-item" href="#">Meals</a></li>
+                                <li><a class="dropdown-item" href="#">Crispy Chicken</a></li>
+                                <li><a class="dropdown-item" href="#">More...</a></li>
+                            </ul>
+                        
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About Us</a>
+                        </li>
+                        
+                    </ul>
+
+                    <!-- Search -->
+                    <form class="d-flex me-2">
+                        <input class="form-control me-2" type="search" placeholder="Search">
+                        <button class="btn btn-warning" type="submit">Search</button>
+                    </form>
+
+                    <!-- Login -->
+                    <button class="btn btn-outline-warning btn-login">Login</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- main section -->
+    <main class="s1">
+        <!-- Carousel -->
+        <div id="foodCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#foodCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#foodCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#foodCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#foodCarousel" data-bs-slide-to="3"></button>
+            </div>
+
+            <!-- Slides -->
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <img src="images/dogs and cats.png" class="d-block w-100 carousel-img" alt="Burger">
+                    <div class="carousel-caption bg-dark bg-opacity-50 rounded p-3 p-md-4">
+                        <h2>BURGER</h2>
+                        <p>Juicy and perfect burger made with love 🍔</p>
+                        <button class="btn btn-outline-warning call-btn">Call Us</button>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <img src="images/French Bulldog.png" class="d-block w-100 carousel-img" alt="Pizza">
+                    <div class="carousel-caption bg-dark bg-opacity-50 rounded p-3 p-md-4">
+                        <h2>PIZZA</h2>
+                        <p>Hot cheesy pizza straight from the oven 🍕</p>
+                        <button class="btn btn-outline-warning call-btn">Call Us</button>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <img src="images/dry food.png" class="d-block w-100 carousel-img" alt="Salad">
+                    <div class="carousel-caption bg-dark bg-opacity-50 rounded p-3 p-md-4">
+                        <h2>HEALTHY SALAD</h2>
+                        <p>Fresh and healthy ingredients for your body 🥗</p>
+                        <button class="btn btn-outline-warning call-btn">Call Us</button>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="carousel-item">
+                    <img src="images/German Shepherd.png" class="d-block w-100 carousel-img" alt="Chicken">
+                    <div class="carousel-caption bg-dark bg-opacity-50 rounded p-3 p-md-4">
+                        <h2>CRISPY CHICKEN</h2>
+                        <p>Crispy outside, juicy inside 🍗</p>
+                        <button class="btn btn-outline-warning call-btn">Call Us</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#foodCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#foodCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </main>
+
+    <!-- section2   -->
+    <section class="s2">
+
+        <!-- welcome -->
+        <div class="welcome_section container-fluid p-4 bg-secondary">
+            <h2 class="text-warning fw-bold text-capitalize">welcome</h2>
+            <p class="text-light fst-italic">Welcome to Urban Bite - Step into a world of gourmet fast food crafted with passion, percision, and premium ingredients. Whether you're craving a juicy burger, artisanal pizza, or a fresh vibrant salad __ we have redefined fast dining to offer you elegance flavor, and comfort in every bite. Sit back, relax, and let us serve you excellence __ fast.</p>
+            <button class="btn btn-warning text-light text-capitalize" >learn more</button>
+        </div>
+
+        <hr>
+
+        <!-- Famous dish  -->
+        <div class="famous_dish container-fluid rounded p-5 bg-secondary mb-4">
+            <h3 class="text-capitalize text-light text-center fst-italic">The Most Famous Dishes In Our Restaurant</h3>
+        </div>
+
+        <!-- Accordion -->
+        <div class="accordion accordion-flush" id="accordionFlushExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-headingOne">
+                <button class="accordion-button collapsed bg-secondary text-light" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                    Fried Chicken
+                </button>
+                </h2>
+                <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">A crispy and flavorful meal made with tender chicken pieces, seasoned with special herbs and spices, coaled in crunchy crust. Perfectly fried and served hot with fries, coleslaw, or your favourite souce.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-headingTwo">
+                <button class="accordion-button collapsed bg-secondary text-light" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                    Types of salad
+                </button>
+                </h2>
+                <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">Enjoy a variety of fresh and flavorful salads made with hand-picked ingredients. Choose from classic salad, fresh garden salad, tangy Greek salad with olives and fela, or creamy coleslaw perfect as a healthy meal.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-headingThree">
+                <button class="accordion-button collapsed bg-secondary text-light" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                    Types of pizza
+                </button>
+                </h2>
+                <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">iscover a range of deliciouse pizzas to satisfy every craving. From the classic Margheritta with fresh basil and mozzarella, to pepperoni loaded with spicy slices, to BBQ chicken with tangy souce, or veggie pizza toped with colorful vegetables.Hot ,cheesy,and freshly backed every time.</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- /Accordion -->
+        <hr>
+
+    </section>
+
+    <!-- section3 -->
+    <section class="s3">
+        <!-- translate from arabic to english -->
+        <section class="ar_to_eg">
+            <!-- header -->
+            <div class="famous_dish container-fluid rounded p-4 bg-secondary">
+                <h3 class="text-capitalize text-light text-center fst-italic">translate from arabic to english</h3>
+            </div>
+            
+            <!-- componant -->
+            <div class="container-fluid rounded p-3 bg-dark">
+                <span class="text-light fw-bold text-capitalize fs-3">write and translate </span>
+                <span class="text-warning fw-bold text-capitalize fs-3">press here</span>
+                <br>
+                <button class="btn btn-warning text-light">Copy</button>
+                <br>
+                <textarea class="mt-4 rounded w-100 p-2" placeholder="translate:" ></textarea>
+            </div>
+
+        </section>
+
+        <hr>
+        <!-- translate from arabic to frensh -->
+        <section class="ar_to_fr">
+            <!-- header -->
+            <div class="famous_dish container-fluid rounded p-4 bg-secondary">
+                <h3 class="text-capitalize text-light text-center fst-italic">translate from arabic to frensh</h3>
+            </div>
+            
+            <!-- componant -->
+            <div class="container-fluid rounded p-3 bg-dark">
+                <span class="text-light fw-bold text-capitalize fs-3">write and translate </span>
+                <span class="text-warning fw-bold text-capitalize fs-3">press here</span>
+                <br>
+                <button class="btn btn-warning text-light">Copy</button>
+                <br>
+                <textarea class="mt-4 rounded w-100 p-2" placeholder="translate:" ></textarea>
+            </div>
+        </section>
+        
+        <hr>
+        <!-- translate from arabic to german -->
+        <section class="ar_to_ge">
+            <!-- header -->
+            <div class="famous_dish container-fluid rounded p-4 bg-secondary">
+                <h3 class="text-capitalize text-light text-center fst-italic">translate from arabic to german</h3>
+            </div>
+            
+            <!-- componant -->
+            <div class="container-fluid rounded p-3 bg-dark">
+                <span class="text-light fw-bold text-capitalize fs-3">write and translate </span>
+                <span class="text-warning fw-bold text-capitalize fs-3">press here</span>
+                <br>
+                <button class="btn btn-warning text-light">Copy</button>
+                <br>
+                <textarea class="mt-4 rounded w-100 p-2" placeholder="translate:" ></textarea>
+            </div>
+        </section>
+
+        <hr>
+    </section>
+
+    <!-- fixed image -->
+    <div class="fixed_image container-fluid rounded mb-5"></div>
+
+    <!-- section4 -->
+    <section class="s4">
+        <!-- header -->
+        <div class="famous_dish container-fluid rounded p-5 bg-secondary mb-5">
+            <h3 class="text-capitalize text-light text-center fst-italic">..popular Dishes in our Restaurant..</h3>
+        </div>
+
+        <!-- continue hereeeee -->
+
+        <div class="container mb-5">
+            <div id="pouplar-dishes"
+            class="row g-4 justify-content-center justify-content-sm-start">
+            <!-- card 1 -->
+                <div class="col-10 col-sm-6 col-lg-4">
+                    <div class="product-card card shadow p-2">
+                        <img src="./images/Persian Cat.png" style="height: 250px" class="card-img-top" alt="..."/>
+                        <div class="card-body">
+                            <h5 class="card-title">Salad</h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn btn-primary d-inline-block ms-auto px-4 text-white text-uppercase">Show</a>
+                            </div>
+                            <p class="card-text">
+                                Fresh garden vegetables mixed with herbs, olives, and feta
+                                cheese create a refreshing salad choice.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 2 -->
+                <div class="col-10 col-sm-6 col-lg-4">
+                    <div class="product-card card shadow p-2">
+                        <img src="./images/Persian Cat.png" style="height: 250px" class="card-img-top" alt="..."/>
+                        <div class="card-body">
+                            <h5 class="card-title">Salad</h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn btn-primary d-inline-block ms-auto px-4 text-white text-uppercase">Show</a>
+                            </div>
+                            <p class="card-text">
+                                Fresh garden vegetables mixed with herbs, olives, and feta
+                                cheese create a refreshing salad choice.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 3 -->
+                <div class="col-10 col-sm-6 col-lg-4">
+                    <div class="product-card card shadow p-2">
+                        <img src="./images/Persian Cat.png" style="height: 250px" class="card-img-top" alt="..."/>
+                        <div class="card-body">
+                            <h5 class="card-title">Salad</h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn btn-primary d-inline-block ms-auto px-4 text-white text-uppercase">Show</a>
+                            </div>
+                            <p class="card-text">
+                                Fresh garden vegetables mixed with herbs, olives, and feta
+                                cheese create a refreshing salad choice.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 4 -->
+                <div class="col-10 col-sm-6 col-lg-4">
+                    <div class="product-card card shadow p-2">
+                        <img src="./images/Persian Cat.png" style="height: 250px" class="card-img-top" alt="..."/>
+                        <div class="card-body">
+                            <h5 class="card-title">Salad</h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn btn-primary d-inline-block ms-auto px-4 text-white text-uppercase">Show</a>
+                            </div>
+                            <p class="card-text">
+                                Fresh garden vegetables mixed with herbs, olives, and feta
+                                cheese create a refreshing salad choice.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- card 5 -->
+                <div class="col-10 col-sm-6 col-lg-4">
+                    <div class="product-card card shadow p-2">
+                        <img src="./images/Persian Cat.png" style="height: 250px" class="card-img-top" alt="..."/>
+                        <div class="card-body">
+                            <h5 class="card-title">Salad</h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn btn-primary d-inline-block ms-auto px-4 text-white text-uppercase">Show</a>
+                            </div>
+                            <p class="card-text">
+                                Fresh garden vegetables mixed with herbs, olives, and feta
+                                cheese create a refreshing salad choice.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 6 -->
+                <div class="col-10 col-sm-6 col-lg-4">
+                    <div class="product-card card shadow p-2">
+                        <img src="./images/Persian Cat.png" style="height: 250px" class="card-img-top" alt="..."/>
+                        <div class="card-body">
+                            <h5 class="card-title">Salad</h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn btn-primary d-inline-block ms-auto px-4 text-white text-uppercase">Show</a>
+                            </div>
+                            <p class="card-text">
+                                Fresh garden vegetables mixed with herbs, olives, and feta
+                                cheese create a refreshing salad choice.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 7 -->
+                <div class="col-10 col-sm-6 col-lg-4">
+                    <div class="product-card card shadow p-2">
+                        <img src="./images/Persian Cat.png" style="height: 250px" class="card-img-top" alt="..."/>
+                        <div class="card-body">
+                            <h5 class="card-title">Salad</h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn btn-primary d-inline-block ms-auto px-4 text-white text-uppercase">Show</a>
+                            </div>
+                            <p class="card-text">
+                                Fresh garden vegetables mixed with herbs, olives, and feta
+                                cheese create a refreshing salad choice.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 8 -->
+                <div class="col-10 col-sm-6 col-lg-4">
+                    <div class="product-card card shadow p-2">
+                        <img src="./images/Persian Cat.png" style="height: 250px" class="card-img-top" alt="..."/>
+                        <div class="card-body">
+                            <h5 class="card-title">Salad</h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn btn-primary d-inline-block ms-auto px-4 text-white text-uppercase">Show</a>
+                            </div>
+                            <p class="card-text">
+                                Fresh garden vegetables mixed with herbs, olives, and feta
+                                cheese create a refreshing salad choice.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- fixed image -->
+    <div class="fixed_image container-fluid rounded mt-4"></div>
+    <hr>
+
+    <!-- section5 -->
+    <section class="s5">
+                <!-- header -->
+        <div class="famous_dish container-fluid rounded p-4 bg-secondary mb-5">
+            <h3 class="text-capitalize text-light text-center fst-italic">..thanks for..</h3>
+        </div>
+
+<div class="container my-5">
+    <div class="row justify-content-center g-4">
+
+        <!-- Card 1 -->
+        <div class="col-12 col-md-6 col-xl-4 d-flex justify-content-center">
+            <div class="card testimonial-card text-white">
+                <img src="images/Majestic Maine Coon.png" class="card-img" alt="background">
+
+                <div class="card-img-overlay d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="fw-bold fst-italic">All Thanks And Appreciation</h5>
+                        <div class="d-flex align-items-center mt-2">
+                            <i class="bi bi-clock me-2"></i>
+                            <small>June 22, 2023</small>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center">
+                        <img src="images/Majestic Maine Coon.png" class="profile-img me-3">
+                        <div>
+                            <h6 class="mb-0 fw-bold">Eng. Salem Mohamed</h6>
+                            <small class="fst-italic">Director Of UI/UX</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-md-6 col-xl-4 d-flex justify-content-center">
+            <div class="card testimonial-card text-white">
+                <img src="images/Majestic Maine Coon.png" class="card-img" alt="background">
+
+                <div class="card-img-overlay d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="fw-bold fst-italic">All Thanks And Appreciation</h5>
+                        <div class="d-flex align-items-center mt-2">
+                            <i class="bi bi-clock me-2"></i>
+                            <small>June 22, 2023</small>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center">
+                        <img src="images/Majestic Maine Coon.png" class="profile-img me-3">
+                        <div>
+                            <h6 class="mb-0 fw-bold">Eng. Salem Mohamed</h6>
+                            <small class="fst-italic">Director Of UI/UX</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-md-6 col-xl-4 d-flex justify-content-center">
+            <div class="card testimonial-card text-white">
+                <img src="images/Majestic Maine Coon.png" class="card-img" alt="background">
+
+                <div class="card-img-overlay d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="fw-bold fst-italic">All Thanks And Appreciation</h5>
+                        <div class="d-flex align-items-center mt-2">
+                            <i class="bi bi-clock me-2"></i>
+                            <small>June 22, 2023</small>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center">
+                        <img src="images/Majestic Maine Coon.png" class="profile-img me-3">
+                        <div>
+                            <h6 class="mb-0 fw-bold">Eng. Salem Mohamed</h6>
+                            <small class="fst-italic">Director Of UI/UX</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+    </section>
+
+    <br>
+    <!-- section6 -->
+    <section class="s6 mt-5">
+        <h3 class="text-capitalize text-warning text-center fst-italic ">Restaurant News</h3>
+        <section class="news">
+            
+            <div class="container my-5">
+                <div class="row align-items-stretch shadow rounded overflow-hidden px-2">
+
+                    <!-- Image column -->
+                    <div class="col-12 col-lg-5 p-0 order-1 order-lg-2">
+                        <img src="images/French Bulldog.png" alt="Podcast Image" class="img-fluid h-100 w-100 podcast-img ">
+                    </div>
+
+                    <!-- Content column -->
+                    <div class="col-12 col-lg-7 p-4 order-2 order-lg-1">
+                    
+                        <h2 class="fw-bold text-warning fst-italic">Podcast Title</h2>
+
+                        <p class="fw-semibold mb-2">
+                            Mon.May 25th 2020
+                        </p>
+                        <div class="bg-warning mb-3" style="width:60px;height:4px;"></div>
+
+                        <p class="mb-4">
+                            In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include
+                            Innovation And Renewal In Every Detail Of Our Dishes And Services...
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-2">
+                            <button class="btn btn-warning text-white">
+                            🎙 Podcast
+                            </button>
+
+                            <button class="btn btn-warning text-white">
+                            ⏱ 43 mins
+                            </button>
+
+                            <button class="btn btn-warning text-white">
+                            ▶ Play Episode
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="container my-5">
+                <div class="row align-items-stretch shadow rounded overflow-hidden px-2">
+
+                    <!-- Image column -->
+                    <div class="col-12 col-lg-5 p-0 order-1 order-lg-1">
+                        <img src="images/French Bulldog.png" alt="Podcast Image" class="img-fluid h-100 w-100 podcast-img">
+                    </div>
+
+                    <!-- Content column -->
+                    <div class="col-12 col-lg-7 p-4 order-2 order-lg-1">
+                    
+                        <h2 class="fw-bold text-warning fst-italic">Podcast Title</h2>
+
+                        <p class="fw-semibold mb-2">
+                            Mon.May 25th 2020
+                        </p>
+                        <div class="bg-warning mb-3" style="width:60px;height:4px;"></div>
+
+                        <p class="mb-4">
+                            In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include
+                            Innovation And Renewal In Every Detail Of Our Dishes And Services...
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-2">
+                            <button class="btn btn-warning text-white">
+                            🎙 Podcast
+                            </button>
+
+                            <button class="btn btn-warning text-white">
+                            ⏱ 43 mins
+                            </button>
+
+                            <button class="btn btn-warning text-white">
+                            ▶ Play Episode
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container my-5">
+                <div class="row align-items-stretch shadow rounded overflow-hidden px-2">
+
+                    <!-- Image column -->
+                    <div class="col-12 col-lg-5 p-0 order-1 order-lg-2">
+                        <img src="images/French Bulldog.png" alt="Podcast Image" class="img-fluid h-100 w-100 podcast-img">
+                    </div>
+
+                    <!-- Content column -->
+                    <div class="col-12 col-lg-7 p-4 order-2 order-lg-1">
+                    
+                        <h2 class="fw-bold text-warning fst-italic">Podcast Title</h2>
+
+                        <p class="fw-semibold mb-2">
+                            Mon.May 25th 2020
+                        </p>
+                        <div class="bg-warning mb-3" style="width:60px;height:4px;"></div>
+
+                        <p class="mb-4">
+                            In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include
+                            Innovation And Renewal In Every Detail Of Our Dishes And Services...
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-2">
+                            <button class="btn btn-warning text-white">
+                            🎙 Podcast
+                            </button>
+
+                            <button class="btn btn-warning text-white">
+                            ⏱ 43 mins
+                            </button>
+
+                            <button class="btn btn-warning text-white">
+                            ▶ Play Episode
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container my-5">
+                <div class="row align-items-stretch shadow rounded overflow-hidden px-2">
+
+                    <!-- Image column -->
+                    <div class="col-12 col-lg-5 p-0 order-1 order-lg-1">
+                        <img src="images/French Bulldog.png" alt="Podcast Image" class="img-fluid h-100 w-100 podcast-img">
+                    </div>
+
+                    <!-- Content column -->
+                    <div class="col-12 col-lg-7 p-4 order-2 order-lg-1">
+                    
+                        <h2 class="fw-bold text-warning fst-italic">Podcast Title</h2>
+
+                        <p class="fw-semibold mb-2">
+                            Mon.May 25th 2020
+                        </p>
+                        <div class="bg-warning mb-3" style="width:60px;height:4px;"></div>
+
+                        <p class="mb-4">
+                            In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include
+                            Innovation And Renewal In Every Detail Of Our Dishes And Services...
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-2">
+                            <button class="btn btn-warning text-white">
+                            🎙 Podcast
+                            </button>
+
+                            <button class="btn btn-warning text-white">
+                            ⏱ 43 mins
+                            </button>
+
+                            <button class="btn btn-warning text-white">
+                            ▶ Play Episode
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </section>
+
+    <!-- section7 -->
+    <section class="s7">
+        <div class="container py-5">
+            <div class="row justify-content-lg-center g-2">
+                <!-- card1 -->
+                <div
+                class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center"
+                >
+                <div
+                    class="card sub-card text-center border-secondary py-2 shadow"
+                    style="width: 180px; height: 180px"
+                >
+                    <h5 class="text-secondary fst-italic">Subscribe Now</h5>
+                    <img
+                    src="./images/s1.jpg"
+                    style="width: 100px; height: 100px; margin: 0 auto"
+                    alt=""
+                    />
+                    <a href="#">Go To Link</a>
+                </div>
+                </div>
+
+                <!-- card2 -->
+                <div
+                class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center"
+                >
+                <div
+                    class="card sub-card text-center border-secondary py-2 shadow"
+                    style="width: 180px; height: 180px"
+                >
+                    <h5 class="text-secondary fst-italic">Subscribe Now</h5>
+                    <img
+                    src="./images/s1.jpg"
+                    style="width: 100px; height: 100px; margin: 0 auto"
+                    alt=""
+                    />
+                    <a href="#">Go To Link</a>
+                </div>
+                </div>
+
+                <!-- card3 -->
+                <div
+                class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center"
+                >
+                <div
+                    class="card sub-card text-center border-secondary py-2 shadow"
+                    style="width: 180px; height: 180px"
+                >
+                    <h5 class="text-secondary fst-italic">Subscribe Now</h5>
+                    <img
+                    src="./images/s1.jpg"
+                    style="width: 100px; height: 100px; margin: 0 auto"
+                    alt=""
+                    />
+                    <a href="#">Go To Link</a>
+                </div>
+                </div>
+
+                <!-- card4 -->
+                <div
+                class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center"
+                >
+                <div
+                    class="card sub-card text-center border-secondary py-2 shadow"
+                    style="width: 180px; height: 180px"
+                >
+                    <h5 class="text-secondary fst-italic">Subscribe Now</h5>
+                    <img
+                    src="./images/s1.jpg"
+                    style="width: 100px; height: 100px; margin: 0 auto"
+                    alt=""
+                    />
+                    <a href="#">Go To Link</a>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+    <div class="container-fluid py-3 bg-secondary">
+        <hr class="border-white" />
+        <div class="container">
+            <div class="row py-3 gap-0 g-0 justify-content-center">
+                <div class="col-10 col-sm-6 col-lg-3 text-center">
+                    <img
+                    src="./images/ChatGPT Image Oct 22, 2025, 01_30_50 PM.png"
+                    style="width: 100px; height: 100px"
+                    alt=""
+                    />
+                    <h5 class="fst-italic fw-bold text-white my-2">Good Company</h5>
+                    <hr class="d-none d-lg-block border-white" />
+                    <p class="text-white-50">Tel: 000-000-000</p>
+                    <p class="text-white-50">Address: EGYPT</p>
+                    <p class="text-white-50">Fax: 000-000-000</p>
+                    <hr class="d-block d-lg-none border-white" />
+                </div>
+                <div class="col-10 col-sm-6 col-lg-3 text-center">
+                    <img
+                    src="./images/ChatGPT Image Oct 22, 2025, 01_30_50 PM.png"
+                    style="width: 100px; height: 100px"
+                    alt=""
+                    />
+                    <h5 class="fst-italic fw-bold text-white my-2">Important Links</h5>
+                    <hr class="d-none d-lg-block border-white" />
+                    <p class="text-white-50">Visit Us</p>
+                    <p class="text-white-50">Take A Look</p>
+                    <p class="text-white-50">Your Health Is More Important</p>
+                    <hr class="d-block d-lg-none border-white" />
+                </div>
+                <div class="col-10 col-sm-6 col-lg-3 text-center">
+                    <img
+                    src="./images/ChatGPT Image Oct 22, 2025, 01_30_50 PM.png"
+                    style="width: 100px; height: 100px"
+                    alt=""
+                    />
+                    <h5 class="fst-italic fw-bold text-white my-2">Vision</h5>
+                    <hr class="d-none d-lg-block border-white" />
+                    <p class="text-white-50">Services For All</p>
+                    <p class="text-white-50">Provide Best Services</p>
+                    <p class="text-white-50">You Will Be Better Than Before</p>
+                    <!-- <hr class="d-block d-lg-none" /> -->
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-white" />
+
+        <h4 class="text-primary text-center py-1">
+            © 2025 FoodExpress. All Rights Reserved. Designed By Dev. Mohamed Yasser
+        </h4>
+    </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
